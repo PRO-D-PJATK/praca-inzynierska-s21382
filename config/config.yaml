@@ -1,0 +1,35 @@
+project:
+  seed: 42
+
+paths:
+  raw_offers: "data/raw/raw_offers.json"
+  clean_offers: "data/interim/clean_offers.json"
+  structured_offers: "data/processed/structured_offers.json"
+  queries: "data/evaluation/queries.json"
+  models_dir: "models"
+  runs_dir: "reports/runs"
+
+bm25:
+  k1: 1.5
+  b: 0.75
+  lowercase: true
+
+embedding:
+  model_name: "BAAI/bge-m3"
+  normalize_l2: true
+
+naive_rag:
+  chunk_size_tokens: 500
+  chunk_overlap_tokens: 50
+
+structured_rag:
+  llm_provider: "ollama"
+  llm_model: "qwen2.5:7b"
+  temperature: 0.0
+  max_retries: 2
+  prompt_version: "v1"
+
+evaluation:
+  top_k: 5
+  aux_top_k: 10
+  alpha: 0.05
