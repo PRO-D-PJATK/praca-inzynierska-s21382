@@ -1,0 +1,206 @@
+{
+  "bm25": {
+    "q01": {
+      "type": "standard",
+      "ndcg5": 0.4452,
+      "mrr5": 0.5
+    },
+    "q02": {
+      "type": "standard",
+      "ndcg5": 0.7522,
+      "mrr5": 0.2
+    },
+    "q03": {
+      "type": "standard",
+      "ndcg5": 0.7869,
+      "mrr5": 1.0
+    },
+    "q04": {
+      "type": "standard",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q05": {
+      "type": "standard",
+      "ndcg5": 0.8304,
+      "mrr5": 0.0
+    },
+    "q06": {
+      "type": "standard",
+      "ndcg5": 0.7745,
+      "mrr5": 0.3333
+    },
+    "q07": {
+      "type": "standard",
+      "ndcg5": 0.4307,
+      "mrr5": 0.25
+    },
+    "q08": {
+      "type": "standard",
+      "ndcg5": 1.0,
+      "mrr5": 1.0
+    },
+    "q09": {
+      "type": "standard",
+      "ndcg5": 0.9214,
+      "mrr5": 1.0
+    },
+    "q10": {
+      "type": "standard",
+      "ndcg5": 0.7699,
+      "mrr5": 0.25
+    },
+    "q11": {
+      "type": "synonym",
+      "ndcg5": 0.7694,
+      "mrr5": 1.0
+    },
+    "q12": {
+      "type": "synonym",
+      "ndcg5": 0.5958,
+      "mrr5": 0.0
+    },
+    "q13": {
+      "type": "synonym",
+      "ndcg5": 0.1696,
+      "mrr5": 0.0
+    },
+    "q14": {
+      "type": "synonym",
+      "ndcg5": 0.8421,
+      "mrr5": 0.5
+    },
+    "q15": {
+      "type": "synonym",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q16": {
+      "type": "synonym",
+      "ndcg5": 0.5679,
+      "mrr5": 0.25
+    },
+    "q17": {
+      "type": "synonym",
+      "ndcg5": 0.6135,
+      "mrr5": 0.3333
+    },
+    "q18": {
+      "type": "synonym",
+      "ndcg5": 0.6399,
+      "mrr5": 0.0
+    },
+    "q19": {
+      "type": "synonym",
+      "ndcg5": 0.8539,
+      "mrr5": 0.0
+    },
+    "q20": {
+      "type": "synonym",
+      "ndcg5": 0.6608,
+      "mrr5": 0.0
+    }
+  },
+  "naive_rag": {
+    "q01": {
+      "type": "standard",
+      "ndcg5": 0.8058,
+      "mrr5": 1.0
+    },
+    "q02": {
+      "type": "standard",
+      "ndcg5": 0.5088,
+      "mrr5": 0.0
+    },
+    "q03": {
+      "type": "standard",
+      "ndcg5": 0.647,
+      "mrr5": 1.0
+    },
+    "q04": {
+      "type": "standard",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q05": {
+      "type": "standard",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q06": {
+      "type": "standard",
+      "ndcg5": 0.6086,
+      "mrr5": 0.5
+    },
+    "q07": {
+      "type": "standard",
+      "ndcg5": 0.7739,
+      "mrr5": 0.5
+    },
+    "q08": {
+      "type": "standard",
+      "ndcg5": 1.0,
+      "mrr5": 1.0
+    },
+    "q09": {
+      "type": "standard",
+      "ndcg5": 0.7968,
+      "mrr5": 1.0
+    },
+    "q10": {
+      "type": "standard",
+      "ndcg5": 0.5958,
+      "mrr5": 0.0
+    },
+    "q11": {
+      "type": "synonym",
+      "ndcg5": 0.8437,
+      "mrr5": 1.0
+    },
+    "q12": {
+      "type": "synonym",
+      "ndcg5": 0.7979,
+      "mrr5": 0.3333
+    },
+    "q13": {
+      "type": "synonym",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q14": {
+      "type": "synonym",
+      "ndcg5": 0.5284,
+      "mrr5": 0.25
+    },
+    "q15": {
+      "type": "synonym",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q16": {
+      "type": "synonym",
+      "ndcg5": 0.8481,
+      "mrr5": 0.5
+    },
+    "q17": {
+      "type": "synonym",
+      "ndcg5": 0.4054,
+      "mrr5": 0.3333
+    },
+    "q18": {
+      "type": "synonym",
+      "ndcg5": 0.8688,
+      "mrr5": 0.0
+    },
+    "q19": {
+      "type": "synonym",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    },
+    "q20": {
+      "type": "synonym",
+      "ndcg5": 1.0,
+      "mrr5": 0.0
+    }
+  }
+}

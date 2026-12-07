@@ -1,0 +1,211 @@
+{
+  "147852": {
+    "skills": [
+      "aws",
+      "sql"
+    ],
+    "min_years_experience": null
+  },
+  "167647": {
+    "skills": [
+      "gcp",
+      "javascript",
+      "typescript"
+    ],
+    "min_years_experience": 4
+  },
+  "165276": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "167728": {
+    "skills": [
+      "react"
+    ],
+    "min_years_experience": null
+  },
+  "167754": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "158995": {
+    "skills": [
+      "c++",
+      "ci/cd",
+      "javascript",
+      "python",
+      "rust",
+      "terraform",
+      "typescript"
+    ],
+    "min_years_experience": null
+  },
+  "167675": {
+    "skills": [
+      "rust"
+    ],
+    "min_years_experience": null
+  },
+  "167194": {
+    "skills": [
+      "aws",
+      "ci/cd",
+      "docker",
+      "linux",
+      "python"
+    ],
+    "min_years_experience": null
+  },
+  "167674": {
+    "skills": [
+      "ci/cd",
+      "datadog",
+      "github actions",
+      "go",
+      "grafana",
+      "llm",
+      "python",
+      "typescript"
+    ],
+    "min_years_experience": null
+  },
+  "167679": {
+    "skills": [
+      "gcp",
+      "python"
+    ],
+    "min_years_experience": null
+  },
+  "158952": {
+    "skills": [
+      "linux",
+      "python"
+    ],
+    "min_years_experience": null
+  },
+  "167763": {
+    "skills": [
+      "go"
+    ],
+    "min_years_experience": 10
+  },
+  "149986": {
+    "skills": [
+      "kubernetes",
+      "linux"
+    ],
+    "min_years_experience": null
+  },
+  "159186": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "167700": {
+    "skills": [
+      "go",
+      "python"
+    ],
+    "min_years_experience": 3
+  },
+  "167719": {
+    "skills": [],
+    "min_years_experience": 3
+  },
+  "165219": {
+    "skills": [
+      "c++",
+      "javascript",
+      "linux"
+    ],
+    "min_years_experience": 5
+  },
+  "158823": {
+    "skills": [],
+    "min_years_experience": 5
+  },
+  "165290": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "167552": {
+    "skills": [
+      "aws",
+      "snowflake"
+    ],
+    "min_years_experience": null
+  },
+  "165510": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "165571": {
+    "skills": [
+      "aws",
+      "docker",
+      "gcp",
+      "grafana",
+      "linux",
+      "python"
+    ],
+    "min_years_experience": 5
+  },
+  "167725": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "166449": {
+    "skills": [
+      "aws",
+      "ci/cd",
+      "kubernetes",
+      "rest",
+      "terraform"
+    ],
+    "min_years_experience": 5
+  },
+  "167731": {
+    "skills": [
+      "python",
+      "sql"
+    ],
+    "min_years_experience": 4
+  },
+  "166453": {
+    "skills": [
+      "aws",
+      "javascript",
+      "python",
+      "react",
+      "typescript"
+    ],
+    "min_years_experience": null
+  },
+  "158530": {
+    "skills": [],
+    "min_years_experience": 1
+  },
+  "167453": {
+    "skills": [],
+    "min_years_experience": null
+  },
+  "166705": {
+    "skills": [
+      "javascript",
+      "postgresql",
+      "react",
+      "redis"
+    ],
+    "min_years_experience": null
+  },
+  "164969": {
+    "skills": [
+      "aws",
+      "azure",
+      "gcp",
+      "javascript",
+      "node.js",
+      "sql"
+    ],
+    "min_years_experience": null
+  }
+}

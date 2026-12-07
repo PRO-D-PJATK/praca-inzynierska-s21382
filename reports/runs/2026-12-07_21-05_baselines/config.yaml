@@ -1,0 +1,34 @@
+seed: 42
+
+paths:
+  raw_offers: data/raw/raw_offers.json
+  clean_offers: data/interim/clean_offers.json
+  processed_offers: data/processed/structured_offers.json
+  splits: data/evaluation/splits.json
+  queries_dev: data/evaluation/queries_dev.json
+  queries_test: data/evaluation/queries_test.json
+  models_dir: models
+  runs_dir: reports/runs
+
+splits:
+  dev_size: 8
+  holdout_size: 30
+  max_per_company: 2
+
+bm25:
+  k1: 1.5
+  b: 0.75
+  lowercase: true
+
+embeddings:
+  model_name: BAAI/bge-m3
+  normalize_l2: true
+
+naive_rag:
+  chunk_size_tokens: 500
+  chunk_overlap_tokens: 50
+
+evaluation:
+  top_k: 5
+  aux_top_k: 10
+  wilcoxon_alpha: 0.05

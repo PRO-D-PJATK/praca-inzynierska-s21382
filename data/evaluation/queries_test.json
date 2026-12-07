@@ -1,0 +1,22 @@
+[
+  {"id": "q01", "type": "standard", "text": "Senior Python backend engineer with REST APIs, PostgreSQL, and cloud deployment"},
+  {"id": "q02", "type": "standard", "text": "Senior DevOps engineer with AWS, Docker, Kubernetes, and CI/CD pipelines"},
+  {"id": "q03", "type": "standard", "text": "Senior cybersecurity engineer focused on threat detection, incident response, and security operations"},
+  {"id": "q04", "type": "standard", "text": "Senior data engineer with SQL, Python, data warehousing, and ETL pipelines"},
+  {"id": "q05", "type": "standard", "text": "Senior frontend developer experienced in React, TypeScript, and CSS"},
+  {"id": "q06", "type": "standard", "text": "Senior Java backend engineer building scalable microservices and distributed systems"},
+  {"id": "q07", "type": "standard", "text": "Senior machine learning engineer working with LLMs, Python, and deep learning models"},
+  {"id": "q08", "type": "standard", "text": "Senior QA automation engineer writing end-to-end tests and CI test frameworks"},
+  {"id": "q09", "type": "standard", "text": "Senior full-stack engineer with Node.js, TypeScript, React, and relational databases"},
+  {"id": "q10", "type": "standard", "text": "Senior Linux systems engineer with kernel, Ubuntu, bash scripting, and infrastructure automation"},
+  {"id": "q11", "type": "synonym",  "text": "Site reliability specialist managing cloud uptime, Kubernetes clusters, Terraform, and monitoring"},
+  {"id": "q12", "type": "synonym",  "text": "Platform infrastructure developer automating Linux servers, containers, and deployment pipelines"},
+  {"id": "q13", "type": "synonym",  "text": "Application security specialist conducting code audits, penetration testing, and cloud hardening"},
+  {"id": "q14", "type": "synonym",  "text": "Analytics specialist designing SQL data models, BI pipelines, and cloud data lakes"},
+  {"id": "q15", "type": "synonym",  "text": "Applied AI builder developing generative AI agents, RAG pipelines, and model inference services"},
+  {"id": "q16", "type": "synonym",  "text": "Distributed systems programmer writing high-throughput backend services in Go or Rust"},
+  {"id": "q17", "type": "synonym",  "text": "Cloud solutions architect designing scalable AWS or GCP architectures for production workloads"},
+  {"id": "q18", "type": "synonym",  "text": "Test engineering specialist building automated regression suites and API quality gates"},
+  {"id": "q19", "type": "synonym",  "text": "Web UI architect developing interactive JavaScript applications and reusable component libraries"},
+  {"id": "q20", "type": "synonym",  "text": "Database reliability specialist optimizing PostgreSQL performance, replication, and high availability"}
+]

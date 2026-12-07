@@ -1,0 +1,7 @@
+[
+  {"id": "d1", "type": "standard", "text": "Senior Python backend engineer with Django, PostgreSQL, Docker, and REST APIs"},
+  {"id": "d2", "type": "synonym",  "text": "Cloud infrastructure specialist automating AWS, Terraform, Linux, and Kubernetes"},
+  {"id": "d3", "type": "standard", "text": "Senior cybersecurity engineer for vulnerability management and cloud security"},
+  {"id": "d4", "type": "synonym",  "text": "Data platform builder designing ETL pipelines with SQL, Python, and Spark"},
+  {"id": "d5", "type": "standard", "text": "Senior frontend engineer with React, TypeScript, and modern web architecture"}
+]

@@ -1,0 +1,91 @@
+{
+  "git_commit": "885b24f",
+  "eval_scope": "top_5_blind",
+  "timings": {
+    "bm25_idx_s": 0.103,
+    "bm25_q_ms": 0.56,
+    "rag_idx_s": 29.47,
+    "rag_q_ms": 1.57,
+    "rag_chunks": 1268
+  },
+  "retrieval_all": {
+    "bm25": {
+      "ndcg5": {
+        "mean": 0.7212,
+        "std": 0.2069
+      },
+      "mrr5": {
+        "mean": 0.3308,
+        "std": 0.3715
+      }
+    },
+    "naive_rag": {
+      "ndcg5": {
+        "mean": 0.8014,
+        "std": 0.1878
+      },
+      "mrr5": {
+        "mean": 0.3708,
+        "std": 0.4052
+      }
+    }
+  },
+  "retrieval_standard": {
+    "bm25": {
+      "ndcg5": {
+        "mean": 0.7711,
+        "std": 0.188
+      },
+      "mrr5": {
+        "mean": 0.4533,
+        "std": 0.3835
+      }
+    },
+    "naive_rag": {
+      "ndcg5": {
+        "mean": 0.7737,
+        "std": 0.1733
+      },
+      "mrr5": {
+        "mean": 0.5,
+        "std": 0.4472
+      }
+    }
+  },
+  "retrieval_synonym": {
+    "bm25": {
+      "ndcg5": {
+        "mean": 0.6713,
+        "std": 0.2128
+      },
+      "mrr5": {
+        "mean": 0.2083,
+        "std": 0.3146
+      }
+    },
+    "naive_rag": {
+      "ndcg5": {
+        "mean": 0.8292,
+        "std": 0.1975
+      },
+      "mrr5": {
+        "mean": 0.2417,
+        "std": 0.3083
+      }
+    }
+  },
+  "wilcoxon": {
+    "wilcoxon_ndcg5_p": 0.2097,
+    "wilcoxon_mrr5_p": 0.321
+  },
+  "diagnostics_top5": {
+    "bm25": {
+      "top5_sales_hits": 2,
+      "top5_canonical_hits": 9
+    },
+    "naive_rag": {
+      "top5_sales_hits": 1,
+      "top5_canonical_hits": 11
+    }
+  }
+}
