@@ -1,0 +1,2540 @@
+{
+  "summary": [
+    {
+      "model": "qwen2.5-coder:7b",
+      "prompt": "v1",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 8.65,
+      "est_394_min": 56.8,
+      "avg_skills": 13.1,
+      "rp_recall": 0.431,
+      "yrs_match": 0.625
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "prompt": "v2",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 2.23,
+      "est_394_min": 14.6,
+      "avg_skills": 11.8,
+      "rp_recall": 0.347,
+      "yrs_match": 0.625
+    },
+    {
+      "model": "mistral-nemo:12b",
+      "prompt": "v1",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 6.88,
+      "est_394_min": 45.1,
+      "avg_skills": 9.9,
+      "rp_recall": 0.333,
+      "yrs_match": 0.625
+    },
+    {
+      "model": "mistral-nemo:12b",
+      "prompt": "v2",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 3.02,
+      "est_394_min": 19.9,
+      "avg_skills": 10.5,
+      "rp_recall": 0.472,
+      "yrs_match": 0.5
+    },
+    {
+      "model": "qwen2.5-coder:14b",
+      "prompt": "v1",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 6.73,
+      "est_394_min": 44.2,
+      "avg_skills": 17.1,
+      "rp_recall": 0.493,
+      "yrs_match": 0.625
+    },
+    {
+      "model": "qwen2.5-coder:14b",
+      "prompt": "v2",
+      "json_ok_pct": 100.0,
+      "first_try_pct": 100.0,
+      "retries": 0,
+      "avg_s": 4.81,
+      "est_394_min": 31.6,
+      "avg_skills": 14.8,
+      "rp_recall": 0.458,
+      "yrs_match": 0.75
+    }
+  ],
+  "details": {
+    "qwen2.5-coder:7b__v1": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Build intuitive, accessible interfaces that help advertisers create and manage campaigns. Partner with product managers, designers, and backend engineers to turn advertiser needs into scoped projects. Own technical design, implementation, testing, and release for medium-sized frontend projects. Communicate progress, dependencies, and risks early so partners can plan around them. Review code and document technical decisions to help the team maintain and extend its work. Improve frontend performance and reliability, address bugs, and contribute reusable components and patterns.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "javascript",
+              "react",
+              "css",
+              "html",
+              "frontend engineering",
+              "production web applications"
+            ],
+            "nice_to_have_skills": [
+              "advertising products",
+              "creative tools",
+              "design systems",
+              "product managers",
+              "designers"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear communication",
+              "collaborative approach",
+              "problem-solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 51.678,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As a Backend Engineer III, you will be responsible for designing, implementing, and maintaining the backend systems that power Monzo's technology product. You will work closely with cross-functional teams to solve complex technical challenges and drive the development of new features and services.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "java",
+              "c",
+              "scala",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "envoy proxy",
+              "aws",
+              "gcp",
+              "react"
+            ],
+            "nice_to_have_skills": [
+              "distributed systems",
+              "resilient software",
+              "product mindset",
+              "customer outcomes",
+              "data-informed decisions",
+              "team collaboration",
+              "ambiguity handling"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "communication",
+              "problem-solving",
+              "adaptability",
+              "teamwork",
+              "flexibility"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.352,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As an Associate Forward Deployed Engineer (FDE) at Databricks, you'll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You'll work directly with enterprise customers to build and productionize Data & AI solutions on the Databricks platform. This early-career role is ideal for a strong Software Engineer looking to grow into a Forward Deployed Engineer. You will embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and our Engineering organization.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "python",
+              "javascript/typescript",
+              "full-stack software engineering",
+              "data structures",
+              "algorithms",
+              "testing",
+              "version control",
+              "cloud platforms (aws, azure, gcp",
+              "ci/cd",
+              "production data architectures",
+              "mlops",
+              "ml/ai models",
+              "ai apis",
+              "communication skills",
+              "customer-facing engineering work"
+            ],
+            "nice_to_have_skills": [
+              "apache spark",
+              "distributed data processing"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "curiosity",
+              "adaptability",
+              "eagerness to explore new technologies"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.988,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Provide technical support for customer integrations, troubleshoot issues, and deliver excellent customer service during night shifts.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "effective communication skills",
+              "xml and json",
+              "git and version control workflows",
+              "api protocols (e.g., rest",
+              "software development lifecycle (sdlc"
+            ],
+            "nice_to_have_skills": [
+              "igaming industry experience",
+              "jira and atlassian stack",
+              "qa processes and test environments",
+              "monitoring systems",
+              "agile frameworks (scrum or kanban",
+              "project management skills"
+            ],
+            "min_years_experience": null,
+            "soft_skills": [
+              "proactive",
+              "client-focused",
+              "flexibility",
+              "adaptability"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.665,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead a team of Solutions Architects in the US region, focusing on PoC delivery, post-sales technical support, and ensuring the technical relationship with customers is successful. Manage the team's growth, performance, and documentation, while working across development, research, pre-sales, and account management teams.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "managing technical teams",
+              "customer-facing team management",
+              "strong ml knowledge",
+              "python",
+              "mlops and devops tools",
+              "kubernetes",
+              "docker",
+              "git",
+              "cloud platforms (aws, gcp, azure"
+            ],
+            "nice_to_have_skills": [
+              "scaling a team through rapid growth",
+              "running llms in production",
+              "multimodal ai models",
+              "devops tooling"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "excellent communication skills",
+              "tolerance for operational work",
+              "bias toward writing things down",
+              "ability to handle ambiguity"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.709,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As a Security Lead, you will be responsible for building and leading the security program for EverAI's platform, which includes Rails products, GPU inference for LLMs, images and video, and payments across several providers. You will set priorities, roadmap, and standards for security, hire and lead a team, and ensure the security of the product, infrastructure, and users.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application security",
+              "external pentests or audits",
+              "code review",
+              "testing and scripting",
+              "ai in security work",
+              "risk communication",
+              "english fluency"
+            ],
+            "nice_to_have_skills": [
+              "ai/llm security testing",
+              "payments security or pci dss experience",
+              "grc, mdm and access management"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "ownership",
+              "autonomy",
+              "clear risk explanation",
+              "product category comfort"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.616,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Administer accurate, timely commission programs for the Revenue organization, validate commission calculations, maintain commission and quota data, support accrual and payroll submissions, and respond to employee and leader inquiries.",
+            "role_category": "sales_marketing",
+            "mandatory_skills": [
+              "sales commissions",
+              "incentive compensation",
+              "commission experience",
+              "strong spreadsheet skills",
+              "analytical and investigative skills",
+              "attention to detail"
+            ],
+            "nice_to_have_skills": [
+              "experience with a commissions platform"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "curiosity",
+              "initiative",
+              "ownership",
+              "critical thinking",
+              "problem-solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.038,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will be the frontline technical expert for our developer community, helping users deploy and scale Temporal in cloud-native environments. You will troubleshoot complex infrastructure issues, optimize performance, and develop automation solutions.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "python",
+              "java",
+              "go",
+              "typescript",
+              "kubernetes",
+              "docker",
+              "prometheus",
+              "grafana",
+              "opentracing",
+              "terraform",
+              "ansible",
+              "cdk"
+            ],
+            "nice_to_have_skills": [
+              "customer-facing positions",
+              "security certificate management",
+              "use case understanding",
+              "temporal design decisions",
+              "architecture best practices"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "communication",
+              "problem-solving",
+              "learning",
+              "passion for helping others",
+              "remote team experience"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.132,
+          "error": null
+        }
+      }
+    ],
+    "qwen2.5-coder:7b__v2": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Build intuitive, accessible interfaces for advertisers to create and manage campaigns. Collaborate with product managers, designers, and backend engineers to turn advertiser needs into scoped projects. Own technical design, implementation, testing, and release for medium-sized frontend projects.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "javascript",
+              "react",
+              "css",
+              "html"
+            ],
+            "nice_to_have_skills": [
+              "typescript",
+              "redux",
+              "webpack",
+              "jest"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear_communication",
+              "collaborative_approach",
+              "problem_solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 1.664,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Develop and maintain backend systems for Monzo's banking platform, focusing on distributed systems, resilience, and data storage.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "java",
+              "c",
+              "scala",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "envoy",
+              "aws",
+              "gcp"
+            ],
+            "nice_to_have_skills": [
+              "rust",
+              "python"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "teamwork",
+              "problem-solving",
+              "communication",
+              "adaptability",
+              "attention to detail",
+              "customer focus"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 1.783,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Hands-on, customer-facing role for building and productionizing Data & AI solutions on the Databricks platform. Work with enterprise customers to deliver production-grade systems and reference architectures.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "python",
+              "javascript/typescript",
+              "data structures",
+              "algorithms",
+              "testing",
+              "version control",
+              "cloud platforms (aws, azure, gcp"
+            ],
+            "nice_to_have_skills": [
+              "apache spark",
+              "ci/cd",
+              "mlops",
+              "ml/ai models",
+              "ai apis"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "excellent communication",
+              "customer-facing engineering"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 1.809,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Provide technical support for partner integrations, handle customer issues, and ensure excellent service during night shifts.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "effective communication skills",
+              "xml and json",
+              "api protocols (e.g., rest",
+              "software development lifecycle (sdlc"
+            ],
+            "nice_to_have_skills": [
+              "igaming industry experience",
+              "jira and atlassian stack",
+              "qa processes and test environments",
+              "monitoring systems",
+              "agile frameworks (scrum or kanban",
+              "project management skills"
+            ],
+            "min_years_experience": null,
+            "soft_skills": [
+              "proactive",
+              "client-focused",
+              "strong work ethic",
+              "eagerness to learn quickly"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.578,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead a team of Solutions Architects for the US region, focusing on PoC delivery, post-sales technical support, and technical research for customer engagements.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "python",
+              "cloud platforms: aws, gcp, azure"
+            ],
+            "nice_to_have_skills": [
+              "work with multimodal ai models",
+              "proficiency with devops tooling"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "excellent communication skills",
+              "tolerance for operational work",
+              "bias toward writing things down"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.19,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead the security program for a rapidly growing AI company with 50 million users, focusing on product and AI security, infrastructure and incidents, and user, data, and compliance.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application_security",
+              "code_review",
+              "external_pentests",
+              "cloud_security",
+              "identity_and_access",
+              "incident_response"
+            ],
+            "nice_to_have_skills": [
+              "ai_llm_security_testing",
+              "payments_security",
+              "pci_dss_experience",
+              "grc",
+              "mdm_and_access_management",
+              "risk_register"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "ownership",
+              "autonomy",
+              "clear_risk_explanation",
+              "english_fluency",
+              "product_category_comfort"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.189,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Administer accurate, timely commission programs for the Revenue organization, validate commission calculations, maintain commission and quota data, support accrual and payroll submissions, and respond to employee and leader inquiries.",
+            "role_category": "sales_marketing",
+            "mandatory_skills": [
+              "sales commissions",
+              "incentive compensation",
+              "excel",
+              "google sheets",
+              "commission platform",
+              "commission tool",
+              "commission calculation",
+              "commission accrual",
+              "commission payment",
+              "commission plan",
+              "employee records",
+              "quota assignment",
+              "commission discrepancy",
+              "commission inquiry",
+              "ad hoc reporting"
+            ],
+            "nice_to_have_skills": [
+              "quotapath",
+              "xactly",
+              "captivateiq",
+              "everstage",
+              "salesforce"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "analytical",
+              "investigative",
+              "attention to detail",
+              "accuracy",
+              "follow-through",
+              "communication",
+              "curiosity",
+              "initiative",
+              "ownership"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.514,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will be the frontline technical expert for our developer community, helping users deploy and scale Temporal in cloud-native environments. You will troubleshoot complex infrastructure issues, optimize performance, and develop automation solutions.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "python",
+              "java",
+              "go",
+              "typescript",
+              "kubernetes",
+              "docker",
+              "prometheus",
+              "grafana",
+              "opentracing",
+              "terraform",
+              "ansible",
+              "cdk"
+            ],
+            "nice_to_have_skills": [
+              "eks",
+              "gke",
+              "security_certificate_management"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "communication",
+              "problem-solving",
+              "customer-facing",
+              "teamwork",
+              "data-driven",
+              "learning"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.075,
+          "error": null
+        }
+      }
+    ],
+    "mistral-nemo:12b__v1": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Build intuitive, accessible interfaces for Reddit's Ads Manager platform. Own medium-sized frontend projects, collaborate with cross-functional teams, and improve performance and reliability.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "javascript",
+              "react",
+              "html",
+              "css",
+              "version_control",
+              "testing"
+            ],
+            "nice_to_have_skills": [
+              "advertising_products",
+              "creative_tools",
+              "design_systems",
+              "performance_optimization"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear_communication",
+              "collaboration",
+              "problem_solving",
+              "independent_work"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 26.663,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Design, develop, and maintain backend services for Monzo's banking platform. Collaborate with cross-functional teams to solve complex challenges and create customer-centric solutions.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "aws",
+              "gcp"
+            ],
+            "nice_to_have_skills": [
+              "react",
+              "system_design",
+              "finance",
+              "payments"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "problem_solving",
+              "ambiguity",
+              "teamwork",
+              "customer_focus"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.81,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As an Associate Forward Deployed Engineer (FDE), you'll work directly with enterprise customers to build and productionize Data & AI solutions on the Databricks platform. You'll embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and the Engineering organization.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "python",
+              "javascript/typescript",
+              "full-stack software engineering",
+              "computer science fundamentals",
+              "ci/cd",
+              "production data architectures",
+              "mlops",
+              "excellent communication skills"
+            ],
+            "nice_to_have_skills": [
+              "apache spark",
+              "distributed data processing",
+              "databricks certification"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "curiosity",
+              "adaptability",
+              "eagerness to explore new technologies"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.022,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Technical Support Engineer - night shifts is responsible for providing full customer support service for our partner's integrations. This role involves understanding and analyzing issues, finding appropriate solutions, integration protocol testing, and delivering excellent customer service during night shifts.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "proactive client-focused attitude",
+              "working knowledge of xml and json"
+            ],
+            "nice_to_have_skills": [
+              "familiarity with igaming industry"
+            ],
+            "min_years_experience": null,
+            "soft_skills": [
+              "strong work ethic",
+              "adaptability",
+              "attention to detail",
+              "teamwork",
+              "customer focus"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 6.434,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead a team of Solutions Architects to deliver ML solutions, optimize customer models, and ensure successful PoC delivery and post-sales support. Manage team performance, allocate accounts, and maintain operational cadence.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "ml knowledge",
+              "python",
+              "team management",
+              "customer facing experience",
+              "communication skills",
+              "operational work tolerance",
+              "ambiguity comfort"
+            ],
+            "nice_to_have_skills": [
+              "team scaling experience",
+              "process definition experience",
+              "hands-on llm production experience",
+              "multimodal ai models experience",
+              "devops tooling proficiency",
+              "preferred technical stack"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "leadership",
+              "problem-solving",
+              "adaptability",
+              "communication",
+              "collaboration",
+              "decision-making"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.321,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead security efforts for a fast-growing AI company with 50M users, including application, infrastructure, and AI security. Build and manage security team, set priorities, and ensure compliance.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application security",
+              "cloud security",
+              "incident response",
+              "risk management",
+              "security leadership"
+            ],
+            "nice_to_have_skills": [
+              "ai/llm security testing",
+              "payments security",
+              "pci dss experience",
+              "grc, mdm and access management"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "autonomous work",
+              "clear communication",
+              "curiosity",
+              "ownership",
+              "researcher's mindset"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.605,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Administer accurate and timely commission programs for the Revenue organization. Validate commission calculations, maintain commission data, support accrual and payroll submissions, and respond to inquiries.",
+            "role_category": "sales_marketing",
+            "mandatory_skills": [
+              "experience in sales commissions",
+              "experience with commissions platform",
+              "proficient excel and google sheets",
+              "strong analytical skills",
+              "exceptional attention to detail"
+            ],
+            "nice_to_have_skills": [
+              "familiarity with salesforce",
+              "experience with ai tools"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear written and verbal communication",
+              "comfort partnering with multiple teams",
+              "curiosity",
+              "initiative",
+              "ownership"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.12,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will serve as the primary technical expert for our developer community, helping users deploy and scale Temporal in cloud-native environments. This role involves troubleshooting complex infrastructure issues, optimizing performance, and developing automation solutions. Ideal candidates thrive on solving distributed systems challenges and improving the developer experience.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "python",
+              "java",
+              "go",
+              "kubernetes",
+              "docker",
+              "prometheus",
+              "grafana",
+              "terraform",
+              "ansible",
+              "cdk",
+              "open_tracing"
+            ],
+            "nice_to_have_skills": [
+              "eks",
+              "gke",
+              "certificate_management",
+              "architecture_best_practices"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "strong_written_verbal_communication",
+              "understand_first_lead_with_data",
+              "passion_for_helping_others",
+              "remote_team_experience"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.026,
+          "error": null
+        }
+      }
+    ],
+    "mistral-nemo:12b__v2": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Build intuitive, accessible frontend interfaces for Reddit's Ads Manager tool. Collaborate with product managers, designers, and backend engineers to turn advertiser needs into scoped projects. Own technical design, implementation, testing, and release for medium-sized frontend projects.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "javascript",
+              "react",
+              "html",
+              "css"
+            ],
+            "nice_to_have_skills": [
+              "advertising_products",
+              "creative_tools",
+              "design_systems"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear_communication",
+              "collaborative_problem_solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.686,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Design, build, and maintain backend services for Monzo's banking platform. Collaborate across teams to solve complex challenges in areas like products, infrastructure, security, payments, and finance.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "envoy_proxy",
+              "aws",
+              "gcp",
+              "react"
+            ],
+            "nice_to_have_skills": [],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "product_mindset",
+              "comfortable_with_ambiguity",
+              "strong_experience_with_backend"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.789,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Embed with customer teams to build and productionize Data & AI solutions on the Databricks platform. Collaborate with senior FDEs and engineering teams to deliver production-grade systems and reference architectures.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "python",
+              "javascript",
+              "typescript",
+              "cloud_platforms",
+              "ci_cd",
+              "version_control"
+            ],
+            "nice_to_have_skills": [
+              "apache_spark",
+              "distributed_data_processing",
+              "mlops",
+              "ml_ai_models",
+              "databricks_certification"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "excellent_communication",
+              "customer_facing_engineering",
+              "curiosity",
+              "adaptability",
+              "eagerness_to_explore_new_technologies"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.258,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Responsible for full customer support service of current partner integrations, including issue analysis, integration protocol testing, and second-level customer support. Requires night shift availability.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "monitoring_tools",
+              "xml",
+              "json",
+              "git",
+              "api_protocols",
+              "sdlc"
+            ],
+            "nice_to_have_skills": [
+              "java",
+              "csharp",
+              "node.js",
+              "typescript",
+              "aws",
+              "azure",
+              "gcp",
+              "kubernetes",
+              "jira",
+              "agile_frameworks",
+              "qa_processes"
+            ],
+            "min_years_experience": 1,
+            "soft_skills": [
+              "proactive",
+              "problem_solving",
+              "troubleshooting",
+              "communication",
+              "learning_quickly"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.093,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead a team of Solutions Architects to deliver ML solutions, optimize customer models, and ensure successful PoC delivery and post-sales support. Collaborate with cross-functional teams to improve platform and drive customer success.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "python",
+              "vllm",
+              "tensorrt-llm",
+              "sglang",
+              "transformers",
+              "openai-anthropic-sdk",
+              "kubernetes",
+              "docker",
+              "git"
+            ],
+            "nice_to_have_skills": [
+              "multimodal-ai",
+              "aws-sagemaker-bedrock",
+              "gcp-vertex-ai",
+              "azure-ml"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "excellent-communication",
+              "operational-tolerance",
+              "ambiguity-comfort",
+              "documentation-process-design"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.567,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead security efforts for a fast-growing AI company with 50M users, including application, infrastructure, and AI security. Build and manage security team.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application_security",
+              "cloud_security",
+              "incident_response",
+              "risk_management",
+              "security_standards"
+            ],
+            "nice_to_have_skills": [
+              "ai_security_testing",
+              "payments_security",
+              "grc",
+              "mdm",
+              "access_management"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "autonomous_working",
+              "clear_communication",
+              "research_curiosity",
+              "risk_explanation"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.121,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Administer accurate commission programs for Revenue organization, validate commission calculations, maintain commission data, support accrual and payroll submissions, respond to inquiries.",
+            "role_category": "other",
+            "mandatory_skills": [
+              "excel",
+              "googlesheets"
+            ],
+            "nice_to_have_skills": [
+              "quotapath",
+              "xactly",
+              "captivateiq",
+              "everstage",
+              "salesforce"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "analytical",
+              "investigative",
+              "attention_to_detail",
+              "communication",
+              "initiative",
+              "ownership"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 2.649,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will serve as the technical expert for our developer community, helping users deploy and scale Temporal in cloud-native environments. This role involves troubleshooting complex infrastructure issues, optimizing performance, and developing automation solutions. The ideal candidate thrives on solving distributed systems challenges and improving developer experience.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "kubernetes",
+              "eks",
+              "gke",
+              "prometheus",
+              "grafana",
+              "terraform",
+              "ansible",
+              "cdk"
+            ],
+            "nice_to_have_skills": [
+              "opentracing",
+              "temporal"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "strong written verbal communication",
+              "understand first lead with data",
+              "passion for helping others"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.036,
+          "error": null
+        }
+      }
+    ],
+    "qwen2.5-coder:14b__v1": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As a Frontend Engineer on the Ads Campaign Manager team at Reddit, you will build intuitive, accessible interfaces for advertisers to create and manage campaigns. You will work independently and collaboratively, own medium-sized frontend projects, and improve performance and reliability.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "frontend engineering",
+              "web applications",
+              "technical design",
+              "implementation",
+              "testing",
+              "code reviews"
+            ],
+            "nice_to_have_skills": [
+              "advertising products",
+              "creative tools",
+              "design systems",
+              "product management",
+              "design"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear communication",
+              "collaborative approach",
+              "problem-solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 10.327,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As a Backend Engineer III at Monzo, you will work on building and maintaining the backend of the company's in-house banking platform. You will be involved in designing and implementing distributed systems, writing resilient software, and working with strongly-typed languages. You will also be responsible for ensuring customer outcomes and making data-informed decisions.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "java",
+              "c",
+              "scala",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "envoy proxy",
+              "aws",
+              "gcp",
+              "react"
+            ],
+            "nice_to_have_skills": [
+              "strong product mindset",
+              "comfortable with ambiguity",
+              "experience with distributed systems",
+              "writing resilient software"
+            ],
+            "min_years_experience": 4,
+            "soft_skills": [
+              "product mindset",
+              "customer outcomes",
+              "data-informed decisions",
+              "comfortable with ambiguity",
+              "collaboration",
+              "flexibility",
+              "wellbeing"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 5.002,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As an Associate Forward Deployed Engineer (FDE) at Databricks, you will work directly with enterprise customers to build and productionize Data & AI solutions on the Databricks platform. You will embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and the Engineering organization.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "python",
+              "javascript/typescript",
+              "full-stack software engineering",
+              "computer science fundamentals",
+              "data structures",
+              "algorithms",
+              "testing",
+              "version control",
+              "cloud platform (aws, azure, or gcp",
+              "ci/cd",
+              "apache spark",
+              "distributed data processing"
+            ],
+            "nice_to_have_skills": [
+              "databricks certification",
+              "mlops",
+              "ml/ai models",
+              "ai apis"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "excellent communication skills",
+              "curiosity",
+              "adaptability",
+              "eagerness to explore new technologies"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 5.893,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Technical Support Engineer is responsible for providing full customer support for current partner integrations, focusing on issue resolution, integration protocol testing, and second-level customer support during night shifts.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "proactive, client-focused attitude",
+              "effective communication skills",
+              "at least upper-intermediate english",
+              "working knowledge of xml and json"
+            ],
+            "nice_to_have_skills": [
+              "familiarity with the igaming industry"
+            ],
+            "min_years_experience": null,
+            "soft_skills": [
+              "proactive",
+              "client-focused",
+              "strong problem-solving",
+              "effective communication",
+              "eagerness to learn",
+              "flexible"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 7.289,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Manager of ML Solutions Architecture leads the US regional Solutions Architecture team, focusing on PoC delivery and post-sales technical support. Responsibilities include managing a team of 9 Solutions Architects, optimizing open-source and proprietary customer models, and ensuring the technical relationship is maintained through production. The role requires strong ML knowledge, technical judgment, and excellent communication skills.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "managing technical teams",
+              "performance management",
+              "customer-facing team management",
+              "llm architectures",
+              "fine-tuning approaches",
+              "evaluation design",
+              "inference internals",
+              "quantization",
+              "kv-cache management",
+              "batching",
+              "routing",
+              "speculative decoding",
+              "python",
+              "communication skills",
+              "operational work",
+              "documentation",
+              "process design",
+              "reporting",
+              "ambiguity management",
+              "distributed teams",
+              "timezones"
+            ],
+            "nice_to_have_skills": [
+              "scaling a team through rapid growth",
+              "customer-facing technical function",
+              "defining process and documentation",
+              "running llms in production",
+              "debugging inference workloads",
+              "multimodal ai models",
+              "devops tooling",
+              "infrastructure-as-code",
+              "docker",
+              "kubernetes",
+              "git",
+              "aws",
+              "gcp",
+              "azure",
+              "vllm",
+              "tensorrt-llm",
+              "sglang",
+              "transformers",
+              "openai/anthropic sdks",
+              "mlops and devops tools"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "tolerance for operational work",
+              "bias toward writing things down",
+              "genuine tolerance",
+              "comfort operating with ambiguity",
+              "flexibility and ownership",
+              "collaborative and innovative culture"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 9.383,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As the Security Lead, you will build and lead the security program for a platform used by 50 million people. You will start hands-on, reviewing code, attacking the product, fixing issues, and setting up the basics. As the function grows, you will hire and lead a team, working with engineering squads, DevOps, and other departments. You will ensure product, AI, infrastructure, and user security, and automate checks to speed up teams.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application security",
+              "code review",
+              "vulnerability management",
+              "incident response",
+              "cloud security",
+              "identity and access management",
+              "ai security testing",
+              "risk management",
+              "english fluency"
+            ],
+            "nice_to_have_skills": [
+              "ai/llm security testing",
+              "payments security",
+              "pci dss experience",
+              "grc",
+              "mdm",
+              "access management",
+              "risk register",
+              "uncensored models and content experience"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "ownership",
+              "autonomy",
+              "clear communication",
+              "curiosity",
+              "problem-solving",
+              "adaptability"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 6.661,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Sales Commissions Analyst will validate commission calculations, maintain commission and quota data in a commissions tool, support accrual and payroll submissions, and respond to employee and leader inquiries. Responsibilities include investigating discrepancies, supporting quota and plan administration, and delivering ad hoc reporting.",
+            "role_category": "sales_marketing",
+            "mandatory_skills": [
+              "sales commissions",
+              "incentive compensation",
+              "excel",
+              "google sheets",
+              "analytical skills",
+              "attention to detail",
+              "communication skills"
+            ],
+            "nice_to_have_skills": [
+              "quopath",
+              "xactly",
+              "captivateiq",
+              "everstage",
+              "salesforce",
+              "automation",
+              "internal ai tools"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "curiosity",
+              "initiative",
+              "ownership",
+              "critical thinking",
+              "discretion"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.311,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will be the frontline technical expert for our developer community, helping users deploy and scale Temporal in cloud-native environments. Responsibilities include troubleshooting complex infrastructure issues, optimizing performance, and developing automation solutions. Ideal for someone who enjoys solving distributed systems challenges and improving the developer experience.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "python",
+              "java",
+              "go",
+              "typescript",
+              "kubernetes",
+              "docker",
+              "prometheus",
+              "grafana",
+              "terraform",
+              "ansible",
+              "cdk"
+            ],
+            "nice_to_have_skills": [
+              "customer-facing roles",
+              "security certificate management",
+              "use case translation",
+              "eks",
+              "gke",
+              "opentracing"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "passionate problem solver",
+              "great communicator",
+              "helping others",
+              "working with remote teams",
+              "seek to understand first",
+              "lead with data",
+              "rely on facts"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.965,
+          "error": null
+        }
+      }
+    ],
+    "qwen2.5-coder:14b__v2": [
+      {
+        "id": "158557",
+        "title": "Frontend Engineer, Ads Campaign Manager",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Builds intuitive, accessible interfaces for advertisers to create and manage campaigns. Collaborates with product managers, designers, and backend engineers. Owns technical design, implementation, testing, and release for medium-sized frontend projects.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "frontend engineering",
+              "web applications",
+              "project management",
+              "technical design",
+              "implementation",
+              "testing",
+              "code reviews"
+            ],
+            "nice_to_have_skills": [
+              "advertising products",
+              "creative tools",
+              "design systems",
+              "partnering with product managers",
+              "designers"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "clear communication",
+              "collaborative approach",
+              "problem-solving"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.627,
+          "error": null
+        }
+      },
+      {
+        "id": "152499",
+        "title": "Backend Engineer III",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "java",
+            "kafka",
+            "kubernetes",
+            "react"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Responsible for developing and maintaining the backend of Monzo's banking platform. Works on distributed systems, writing resilient software, and using strongly-typed languages. Involved in product development, customer outcomes, and data-informed decisions.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "go",
+              "cassandra",
+              "kafka",
+              "kubernetes",
+              "docker",
+              "envoy proxy",
+              "aws",
+              "gcp"
+            ],
+            "nice_to_have_skills": [],
+            "min_years_experience": null,
+            "soft_skills": [
+              "product mindset",
+              "comfortable with ambiguity",
+              "collaboration",
+              "data-informed decisions",
+              "customer outcomes"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 3.702,
+          "error": null
+        }
+      },
+      {
+        "id": "167702",
+        "title": "Associate Forward Deployed Engineer (FDE)",
+        "industry": "Software Engineering",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "ci/cd",
+            "gcp",
+            "javascript",
+            "python",
+            "spark",
+            "typescript"
+          ],
+          "min_years_experience": 2
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As an Associate Forward Deployed Engineer (FDE) at Databricks, you'll work directly with enterprise customers to build and productionize Data & AI solutions on the Databricks platform. You'll embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and the Engineering organization.",
+            "role_category": "software_engineering",
+            "mandatory_skills": [
+              "python",
+              "javascript/typescript",
+              "back-end services",
+              "apis",
+              "modern front-end frameworks",
+              "data structures",
+              "algorithms",
+              "testing",
+              "version control",
+              "cloud platforms (aws, azure, or gcp",
+              "ci/cd",
+              "production data architectures",
+              "mlops",
+              "ml/ai models",
+              "ai apis",
+              "apache spark",
+              "distributed data processing"
+            ],
+            "nice_to_have_skills": [
+              "databricks certification"
+            ],
+            "min_years_experience": 2,
+            "soft_skills": [
+              "communication",
+              "curiosity",
+              "adaptability",
+              "eagerness to explore new technologies"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 5.709,
+          "error": null
+        }
+      },
+      {
+        "id": "158523",
+        "title": "Technical Support Engineer - night shifts",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "c#",
+            "gcp",
+            "git",
+            "grafana",
+            "java",
+            "javascript",
+            "kubernetes",
+            "node.js",
+            "rest",
+            "typescript"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Responsible for full customer support service of current partner's integrations, using monitoring tools and troubleshooting skills.",
+            "role_category": "support",
+            "mandatory_skills": [
+              "xml",
+              "json",
+              "git",
+              "api protocols",
+              "software development lifecycle"
+            ],
+            "nice_to_have_skills": [
+              "java",
+              "c#",
+              "node.js",
+              "typescript",
+              "cloud infrastructure",
+              "kubernetes",
+              "jira",
+              "atlassian stack",
+              "qa processes",
+              "agile frameworks",
+              "project management"
+            ],
+            "min_years_experience": null,
+            "soft_skills": [
+              "proactive",
+              "client-focused",
+              "strong work ethic",
+              "problem-solving",
+              "effective communication",
+              "eagerness to learn"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.131,
+          "error": null
+        }
+      },
+      {
+        "id": "166701",
+        "title": "Manager, ML Solutions Architecture - Token Factory",
+        "industry": "Product & Operations",
+        "rule_parser": {
+          "skills": [
+            "aws",
+            "azure",
+            "docker",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "Lead a team of ML Solutions Architects in delivering PoC and post-sales technical support for AI/ML projects. Manage technical delivery, performance reviews, and team growth. Ensure high-quality technical relationships and documentation.",
+            "role_category": "data_ai",
+            "mandatory_skills": [
+              "python",
+              "llm architectures",
+              "fine-tuning approaches",
+              "evaluation design",
+              "inference internals",
+              "quantization",
+              "kv-cache management",
+              "batching",
+              "routing",
+              "speculative decoding",
+              "vllm",
+              "tensorrt-llm",
+              "sglang",
+              "transformers",
+              "openai/anthropic sdks",
+              "kubernetes",
+              "docker",
+              "git",
+              "aws (sagemaker, bedrock",
+              "gcp (vertex ai",
+              "azure (azure ml"
+            ],
+            "nice_to_have_skills": [
+              "scaling a team through rapid growth",
+              "customer-facing technical function",
+              "defining process and documentation",
+              "running llms in production",
+              "debugging inference workloads",
+              "multimodal ai models",
+              "devops tooling",
+              "infrastructure-as-code"
+            ],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "strong communication skills",
+              "technical judgment",
+              "tolerance for operational work",
+              "operating with ambiguity",
+              "writing things down"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 7.333,
+          "error": null
+        }
+      },
+      {
+        "id": "167478",
+        "title": "Security Lead (Remote - Lithuania)",
+        "industry": "Cybersecurity",
+        "rule_parser": {
+          "skills": [
+            "bash",
+            "ci/cd",
+            "gcp",
+            "git",
+            "kubernetes",
+            "llm",
+            "python"
+          ],
+          "min_years_experience": null
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "As the Security Lead, you will build and lead a comprehensive security program for a platform used by 50 million people, focusing on application, infrastructure, and product security. You will handle hands-on security tasks, conduct code reviews, and manage external pentests and audits.",
+            "role_category": "cybersecurity",
+            "mandatory_skills": [
+              "application security",
+              "code review",
+              "external pentests",
+              "incident response",
+              "cloud security",
+              "identity and access management"
+            ],
+            "nice_to_have_skills": [
+              "ai/llm security testing",
+              "payments security",
+              "pci dss",
+              "grc",
+              "mdm",
+              "risk register"
+            ],
+            "min_years_experience": 5,
+            "soft_skills": [
+              "ownership",
+              "autonomy",
+              "clear communication",
+              "curiosity",
+              "adaptability"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 5.122,
+          "error": null
+        }
+      },
+      {
+        "id": "167681",
+        "title": "Sales Commissions Analyst",
+        "industry": "Finance & Accounting",
+        "rule_parser": {
+          "skills": [],
+          "min_years_experience": 3
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Commissions Analyst role involves validating commission calculations, maintaining commission and quota data, supporting accrual and payroll submissions, and delivering ad hoc reporting. The analyst will work with Sales, Customer Success, Revenue Operations, Finance, and Payroll teams to investigate discrepancies, support quota and plan administration, and automate manual processes.",
+            "role_category": "sales_marketing",
+            "mandatory_skills": [
+              "excel",
+              "google sheets",
+              "sales commissions",
+              "incentive compensation",
+              "quopath",
+              "xactly",
+              "captivateiq",
+              "everstage",
+              "salesforce"
+            ],
+            "nice_to_have_skills": [],
+            "min_years_experience": 3,
+            "soft_skills": [
+              "curiosity",
+              "attention to detail",
+              "initiative",
+              "ownership",
+              "written and verbal communication"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.714,
+          "error": null
+        }
+      },
+      {
+        "id": "166925",
+        "title": "Senior Developer Success Engineer",
+        "industry": "Technical Support",
+        "rule_parser": {
+          "skills": [
+            "ansible",
+            "aws",
+            "docker",
+            "gcp",
+            "go",
+            "grafana",
+            "java",
+            "kubernetes",
+            "prometheus",
+            "python",
+            "terraform",
+            "typescript"
+          ],
+          "min_years_experience": 6
+        },
+        "llm": {
+          "ok": true,
+          "data": {
+            "role_summary": "The Senior Developer Success Engineer will help users deploy and scale Temporal in cloud-native environments, troubleshoot complex infrastructure issues, optimize performance, and develop automation solutions. This role requires expertise in cloud-native infrastructure, Kubernetes, and observability tools.",
+            "role_category": "devops_infrastructure",
+            "mandatory_skills": [
+              "python",
+              "java",
+              "go",
+              "typescript",
+              "kubernetes",
+              "prometheus",
+              "grafana",
+              "terraform",
+              "ansible",
+              "cdk"
+            ],
+            "nice_to_have_skills": [
+              "eks",
+              "gke",
+              "opentracing",
+              "security certificate management"
+            ],
+            "min_years_experience": 6,
+            "soft_skills": [
+              "problem-solving",
+              "communication",
+              "customer-facing",
+              "remote team collaboration",
+              "written and verbal communication",
+              "empathy"
+            ]
+          },
+          "retries": 0,
+          "elapsed_s": 4.167,
+          "error": null
+        }
+      }
+    ]
+  }
+}

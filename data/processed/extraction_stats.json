@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5-coder:14b",
+  "prompt": "v2",
+  "total": 394,
+  "json_ok": 394,
+  "json_ok_pct": 100.0,
+  "first_try_pct": 99.49,
+  "retries": 2,
+  "avg_s": 4.6,
+  "total_min": 30.19
+}

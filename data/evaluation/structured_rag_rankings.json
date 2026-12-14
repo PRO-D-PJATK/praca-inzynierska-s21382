@@ -1,0 +1,1042 @@
+{
+  "q01": [
+    {
+      "offer_id": "166691",
+      "score": 0.799,
+      "title": "Senior Python Backend Engineer"
+    },
+    {
+      "offer_id": "166693",
+      "score": 0.7775,
+      "title": "Senior Python Backend Engineer, Financial Systems"
+    },
+    {
+      "offer_id": "167746",
+      "score": 0.775,
+      "title": "Senior Infrastructure Engineer/SRE"
+    },
+    {
+      "offer_id": "152173",
+      "score": 0.7737,
+      "title": "Professional Services Engineer"
+    },
+    {
+      "offer_id": "167740",
+      "score": 0.7657,
+      "title": "Senior Full Stack Engineer - Conversation Intelligence"
+    },
+    {
+      "offer_id": "167617",
+      "score": 0.7644,
+      "title": "Senior Backend Software Engineer"
+    },
+    {
+      "offer_id": "167604",
+      "score": 0.7448,
+      "title": "Senior Full-Stack Engineer"
+    },
+    {
+      "offer_id": "166687",
+      "score": 0.7348,
+      "title": "Senior Forward Deployed Engineer"
+    },
+    {
+      "offer_id": "166921",
+      "score": 0.73,
+      "title": "Sr. Software Engineer (Fullstack/Backend)"
+    },
+    {
+      "offer_id": "167618",
+      "score": 0.7284,
+      "title": "Senior Software Engineer"
+    }
+  ],
+  "q02": [
+    {
+      "offer_id": "167504",
+      "score": 0.7875,
+      "title": "Lead Data Platform Engineer - SC cleared"
+    },
+    {
+      "offer_id": "166424",
+      "score": 0.7863,
+      "title": "Senior MLOps Engineer - Advertising"
+    },
+    {
+      "offer_id": "167716",
+      "score": 0.7791,
+      "title": "Senior Security Engineer"
+    },
+    {
+      "offer_id": "165461",
+      "score": 0.7673,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "166449",
+      "score": 0.767,
+      "title": "Staff Cloud Engineer"
+    },
+    {
+      "offer_id": "167502",
+      "score": 0.7547,
+      "title": "Lead Data Engineer (Active SC clearance)"
+    },
+    {
+      "offer_id": "158996",
+      "score": 0.7487,
+      "title": "Cloud Operations Engineer"
+    },
+    {
+      "offer_id": "158550",
+      "score": 0.7481,
+      "title": "Senior Staff Backend Engineer"
+    },
+    {
+      "offer_id": "167501",
+      "score": 0.7464,
+      "title": "Lead Data Engineer"
+    },
+    {
+      "offer_id": "152173",
+      "score": 0.7444,
+      "title": "Professional Services Engineer"
+    }
+  ],
+  "q03": [
+    {
+      "offer_id": "167716",
+      "score": 0.7095,
+      "title": "Senior Security Engineer"
+    },
+    {
+      "offer_id": "166417",
+      "score": 0.6791,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "165571",
+      "score": 0.6658,
+      "title": "Senior Engineer, Platform Security and Reliability"
+    },
+    {
+      "offer_id": "166909",
+      "score": 0.6612,
+      "title": "Senior Frontend Engineer"
+    },
+    {
+      "offer_id": "165461",
+      "score": 0.6576,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "158514",
+      "score": 0.6517,
+      "title": "Embedded Linux Senior Software Engineer - Optimisation"
+    },
+    {
+      "offer_id": "165219",
+      "score": 0.6516,
+      "title": "Senior Software Engineer, Windows/Enterprise"
+    },
+    {
+      "offer_id": "167590",
+      "score": 0.6507,
+      "title": "Information Security Engineer"
+    },
+    {
+      "offer_id": "167467",
+      "score": 0.6506,
+      "title": "Senior Back End Engineer"
+    },
+    {
+      "offer_id": "167746",
+      "score": 0.6472,
+      "title": "Senior Infrastructure Engineer/SRE"
+    }
+  ],
+  "q04": [
+    {
+      "offer_id": "167503",
+      "score": 0.8778,
+      "title": "Lead Data Engineer (SC)"
+    },
+    {
+      "offer_id": "166691",
+      "score": 0.8325,
+      "title": "Senior Python Backend Engineer"
+    },
+    {
+      "offer_id": "166693",
+      "score": 0.8189,
+      "title": "Senior Python Backend Engineer, Financial Systems"
+    },
+    {
+      "offer_id": "167501",
+      "score": 0.8108,
+      "title": "Lead Data Engineer"
+    },
+    {
+      "offer_id": "149988",
+      "score": 0.8091,
+      "title": "Software Engineer - Data Infrastructure - Kafka"
+    },
+    {
+      "offer_id": "166417",
+      "score": 0.8062,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "167502",
+      "score": 0.8041,
+      "title": "Lead Data Engineer (Active SC clearance)"
+    },
+    {
+      "offer_id": "167709",
+      "score": 0.7872,
+      "title": "Senior AI & ML Engineer - AML Search Quality"
+    },
+    {
+      "offer_id": "154597",
+      "score": 0.7801,
+      "title": "Senior Software Engineer, Graph Analytics"
+    },
+    {
+      "offer_id": "167713",
+      "score": 0.7633,
+      "title": "Forward Deployed Engineer"
+    }
+  ],
+  "q05": [
+    {
+      "offer_id": "167619",
+      "score": 0.8863,
+      "title": "Senior Frontend Engineer"
+    },
+    {
+      "offer_id": "166909",
+      "score": 0.879,
+      "title": "Senior Frontend Engineer"
+    },
+    {
+      "offer_id": "167618",
+      "score": 0.8335,
+      "title": "Senior Software Engineer"
+    },
+    {
+      "offer_id": "158818",
+      "score": 0.8068,
+      "title": "Senior Full Stack Engineer"
+    },
+    {
+      "offer_id": "158175",
+      "score": 0.8066,
+      "title": "Staff Software Engineer, Frontend"
+    },
+    {
+      "offer_id": "166921",
+      "score": 0.8065,
+      "title": "Sr. Software Engineer (Fullstack/Backend)"
+    },
+    {
+      "offer_id": "167647",
+      "score": 0.7737,
+      "title": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)"
+    },
+    {
+      "offer_id": "167457",
+      "score": 0.7557,
+      "title": "Senior Front End Engineer"
+    },
+    {
+      "offer_id": "166430",
+      "score": 0.7491,
+      "title": "Siena - Platform Experience Engineer"
+    },
+    {
+      "offer_id": "167740",
+      "score": 0.7484,
+      "title": "Senior Full Stack Engineer - Conversation Intelligence"
+    }
+  ],
+  "q06": [
+    {
+      "offer_id": "158394",
+      "score": 0.9084,
+      "title": "Senior Software Engineer"
+    },
+    {
+      "offer_id": "167613",
+      "score": 0.902,
+      "title": "Senior Backend Engineer"
+    },
+    {
+      "offer_id": "167467",
+      "score": 0.8973,
+      "title": "Senior Back End Engineer"
+    },
+    {
+      "offer_id": "165209",
+      "score": 0.893,
+      "title": "Senior Software Engineer (Java)"
+    },
+    {
+      "offer_id": "166914",
+      "score": 0.8798,
+      "title": "Senior Backend Engineer"
+    },
+    {
+      "offer_id": "166930",
+      "score": 0.8418,
+      "title": "Senior Staff Engineer, Open Source Server"
+    },
+    {
+      "offer_id": "167507",
+      "score": 0.8387,
+      "title": "Lead Software Engineer (Active SC)"
+    },
+    {
+      "offer_id": "167463",
+      "score": 0.8184,
+      "title": "Senior Back End Engineer - Sportsbook"
+    },
+    {
+      "offer_id": "150065",
+      "score": 0.8147,
+      "title": "Data/ Java Engineer (AI/LLM Chatbot, Customer Service)"
+    },
+    {
+      "offer_id": "165461",
+      "score": 0.7972,
+      "title": "Senior Site Reliability Engineer"
+    }
+  ],
+  "q07": [
+    {
+      "offer_id": "166424",
+      "score": 0.8634,
+      "title": "Senior MLOps Engineer - Advertising"
+    },
+    {
+      "offer_id": "167194",
+      "score": 0.8366,
+      "title": "Senior MLOps Engineer - Edge"
+    },
+    {
+      "offer_id": "166691",
+      "score": 0.8338,
+      "title": "Senior Python Backend Engineer"
+    },
+    {
+      "offer_id": "166693",
+      "score": 0.8269,
+      "title": "Senior Python Backend Engineer, Financial Systems"
+    },
+    {
+      "offer_id": "167709",
+      "score": 0.8261,
+      "title": "Senior AI & ML Engineer - AML Search Quality"
+    },
+    {
+      "offer_id": "149974",
+      "score": 0.8251,
+      "title": "Senior Software Engineer - Python/MongoDB"
+    },
+    {
+      "offer_id": "167553",
+      "score": 0.8226,
+      "title": "AI DevOps Engineer"
+    },
+    {
+      "offer_id": "166687",
+      "score": 0.813,
+      "title": "Senior Forward Deployed Engineer"
+    },
+    {
+      "offer_id": "150065",
+      "score": 0.8066,
+      "title": "Data/ Java Engineer (AI/LLM Chatbot, Customer Service)"
+    },
+    {
+      "offer_id": "158952",
+      "score": 0.7949,
+      "title": "Python Software Engineer, Commercial Systems"
+    }
+  ],
+  "q08": [
+    {
+      "offer_id": "167612",
+      "score": 0.7321,
+      "title": "Senior QA Engineer (Manual)"
+    },
+    {
+      "offer_id": "167730",
+      "score": 0.7045,
+      "title": "Senior Quality Assurance Engineer"
+    },
+    {
+      "offer_id": "167671",
+      "score": 0.6782,
+      "title": "Senior QA Engineer - LATAM"
+    },
+    {
+      "offer_id": "167467",
+      "score": 0.6574,
+      "title": "Senior Back End Engineer"
+    },
+    {
+      "offer_id": "165497",
+      "score": 0.6548,
+      "title": "1207 - QA Automation"
+    },
+    {
+      "offer_id": "166415",
+      "score": 0.6462,
+      "title": "Senior SDET - Real Estate"
+    },
+    {
+      "offer_id": "166947",
+      "score": 0.6409,
+      "title": "Senior Software Development Engineer in Test (SDET)"
+    },
+    {
+      "offer_id": "164887",
+      "score": 0.6394,
+      "title": "Manual QA Engineer (Game Client)"
+    },
+    {
+      "offer_id": "152402",
+      "score": 0.6381,
+      "title": "Staff Quality Engineer"
+    },
+    {
+      "offer_id": "167716",
+      "score": 0.6348,
+      "title": "Senior Security Engineer"
+    }
+  ],
+  "q09": [
+    {
+      "offer_id": "158818",
+      "score": 0.8353,
+      "title": "Senior Full Stack Engineer"
+    },
+    {
+      "offer_id": "166921",
+      "score": 0.8196,
+      "title": "Sr. Software Engineer (Fullstack/Backend)"
+    },
+    {
+      "offer_id": "167618",
+      "score": 0.8153,
+      "title": "Senior Software Engineer"
+    },
+    {
+      "offer_id": "166909",
+      "score": 0.8083,
+      "title": "Senior Frontend Engineer"
+    },
+    {
+      "offer_id": "167604",
+      "score": 0.8071,
+      "title": "Senior Full-Stack Engineer"
+    },
+    {
+      "offer_id": "166430",
+      "score": 0.7974,
+      "title": "Siena - Platform Experience Engineer"
+    },
+    {
+      "offer_id": "154458",
+      "score": 0.7844,
+      "title": "Staff Product Engineer - Americas"
+    },
+    {
+      "offer_id": "158830",
+      "score": 0.7771,
+      "title": "Developer Relations Engineer (New York, NY)"
+    },
+    {
+      "offer_id": "152060",
+      "score": 0.7736,
+      "title": "Developer Relations Engineer"
+    },
+    {
+      "offer_id": "158175",
+      "score": 0.7721,
+      "title": "Staff Software Engineer, Frontend"
+    }
+  ],
+  "q10": [
+    {
+      "offer_id": "149975",
+      "score": 0.8374,
+      "title": "Senior Ubuntu Embedded IoT System Engineer"
+    },
+    {
+      "offer_id": "149940",
+      "score": 0.8268,
+      "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware"
+    },
+    {
+      "offer_id": "166417",
+      "score": 0.8207,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "158610",
+      "score": 0.8199,
+      "title": "Kernel Build Automation Engineer - Ubuntu Linux"
+    },
+    {
+      "offer_id": "167553",
+      "score": 0.7898,
+      "title": "AI DevOps Engineer"
+    },
+    {
+      "offer_id": "158514",
+      "score": 0.7829,
+      "title": "Embedded Linux Senior Software Engineer - Optimisation"
+    },
+    {
+      "offer_id": "167578",
+      "score": 0.7774,
+      "title": "Senior ICT Technician"
+    },
+    {
+      "offer_id": "165568",
+      "score": 0.7766,
+      "title": "Platform Automation and Infrastructure Engineer"
+    },
+    {
+      "offer_id": "167504",
+      "score": 0.7749,
+      "title": "Lead Data Platform Engineer - SC cleared"
+    },
+    {
+      "offer_id": "149973",
+      "score": 0.7606,
+      "title": "Software Engineering Manager - Container and Virtualisation Infrastructure"
+    }
+  ],
+  "q11": [
+    {
+      "offer_id": "154637",
+      "score": 0.8458,
+      "title": "Site Reliability Engineer 2"
+    },
+    {
+      "offer_id": "166417",
+      "score": 0.8386,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "165461",
+      "score": 0.8256,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "166449",
+      "score": 0.8228,
+      "title": "Staff Cloud Engineer"
+    },
+    {
+      "offer_id": "167746",
+      "score": 0.8079,
+      "title": "Senior Infrastructure Engineer/SRE"
+    },
+    {
+      "offer_id": "166925",
+      "score": 0.7489,
+      "title": "Senior Developer Success Engineer"
+    },
+    {
+      "offer_id": "158274",
+      "score": 0.7459,
+      "title": "Infrastructure Engineer"
+    },
+    {
+      "offer_id": "167506",
+      "score": 0.7365,
+      "title": "Lead QA Engineer"
+    },
+    {
+      "offer_id": "167716",
+      "score": 0.7252,
+      "title": "Senior Security Engineer"
+    },
+    {
+      "offer_id": "167553",
+      "score": 0.7212,
+      "title": "AI DevOps Engineer"
+    }
+  ],
+  "q12": [
+    {
+      "offer_id": "165568",
+      "score": 0.8911,
+      "title": "Platform Automation and Infrastructure Engineer"
+    },
+    {
+      "offer_id": "158610",
+      "score": 0.843,
+      "title": "Kernel Build Automation Engineer - Ubuntu Linux"
+    },
+    {
+      "offer_id": "149986",
+      "score": 0.8175,
+      "title": "Site Reliability Engineering Manager"
+    },
+    {
+      "offer_id": "167504",
+      "score": 0.8059,
+      "title": "Lead Data Platform Engineer - SC cleared"
+    },
+    {
+      "offer_id": "149979",
+      "score": 0.8052,
+      "title": "Information Systems - Open Source Technical Architect"
+    },
+    {
+      "offer_id": "149939",
+      "score": 0.8039,
+      "title": "GitOps Engineering Manager"
+    },
+    {
+      "offer_id": "158514",
+      "score": 0.8015,
+      "title": "Embedded Linux Senior Software Engineer - Optimisation"
+    },
+    {
+      "offer_id": "149973",
+      "score": 0.7984,
+      "title": "Software Engineering Manager - Container and Virtualisation Infrastructure"
+    },
+    {
+      "offer_id": "149978",
+      "score": 0.7958,
+      "title": "Software Engineer - Cloud Images"
+    },
+    {
+      "offer_id": "167553",
+      "score": 0.7945,
+      "title": "AI DevOps Engineer"
+    }
+  ],
+  "q13": [
+    {
+      "offer_id": "158817",
+      "score": 0.6569,
+      "title": "Application Security Engineer, Generative AI"
+    },
+    {
+      "offer_id": "167716",
+      "score": 0.6528,
+      "title": "Senior Security Engineer"
+    },
+    {
+      "offer_id": "152175",
+      "score": 0.6462,
+      "title": "Product Security Engineer"
+    },
+    {
+      "offer_id": "167730",
+      "score": 0.6399,
+      "title": "Senior Quality Assurance Engineer"
+    },
+    {
+      "offer_id": "158954",
+      "score": 0.6299,
+      "title": "Python Software Engineer - Ubuntu Hardware Certification Team"
+    },
+    {
+      "offer_id": "158635",
+      "score": 0.6252,
+      "title": "Staff Software Engineer, Security Factory: Static Analysis"
+    },
+    {
+      "offer_id": "167502",
+      "score": 0.6235,
+      "title": "Lead Data Engineer (Active SC clearance)"
+    },
+    {
+      "offer_id": "149979",
+      "score": 0.6227,
+      "title": "Information Systems - Open Source Technical Architect"
+    },
+    {
+      "offer_id": "167582",
+      "score": 0.6216,
+      "title": "Senior Backend Software Engineer (Build Ecosystem team)"
+    },
+    {
+      "offer_id": "154597",
+      "score": 0.62,
+      "title": "Senior Software Engineer, Graph Analytics"
+    }
+  ],
+  "q14": [
+    {
+      "offer_id": "167503",
+      "score": 0.8183,
+      "title": "Lead Data Engineer (SC)"
+    },
+    {
+      "offer_id": "167501",
+      "score": 0.7838,
+      "title": "Lead Data Engineer"
+    },
+    {
+      "offer_id": "167502",
+      "score": 0.7794,
+      "title": "Lead Data Engineer (Active SC clearance)"
+    },
+    {
+      "offer_id": "147852",
+      "score": 0.7743,
+      "title": "Principal Analyst, Data Integration"
+    },
+    {
+      "offer_id": "166458",
+      "score": 0.7722,
+      "title": "Senior Customer Success Architect, Strategic - West"
+    },
+    {
+      "offer_id": "167731",
+      "score": 0.7671,
+      "title": "Data Analyst II"
+    },
+    {
+      "offer_id": "149988",
+      "score": 0.7636,
+      "title": "Software Engineer - Data Infrastructure - Kafka"
+    },
+    {
+      "offer_id": "149966",
+      "score": 0.7624,
+      "title": "Manager, People Analytics"
+    },
+    {
+      "offer_id": "167498",
+      "score": 0.7487,
+      "title": "Lead Data Analyst"
+    },
+    {
+      "offer_id": "167732",
+      "score": 0.7475,
+      "title": "Applied Data Scientist"
+    }
+  ],
+  "q15": [
+    {
+      "offer_id": "167553",
+      "score": 0.7609,
+      "title": "AI DevOps Engineer"
+    },
+    {
+      "offer_id": "167549",
+      "score": 0.7471,
+      "title": "Full Stack AI Engineer"
+    },
+    {
+      "offer_id": "167751",
+      "score": 0.7133,
+      "title": "Senior Machine Learning Engineer"
+    },
+    {
+      "offer_id": "167589",
+      "score": 0.6841,
+      "title": "Staff Applied AI Researcher (Agentic Search)"
+    },
+    {
+      "offer_id": "158822",
+      "score": 0.6768,
+      "title": "Lead Engineer - AI Agent Voice Experience"
+    },
+    {
+      "offer_id": "167554",
+      "score": 0.6749,
+      "title": "AI/ML Engineer - freelancer"
+    },
+    {
+      "offer_id": "165089",
+      "score": 0.6535,
+      "title": "AI Application Engineer, APJ"
+    },
+    {
+      "offer_id": "167674",
+      "score": 0.651,
+      "title": "AI Platform Engineer"
+    },
+    {
+      "offer_id": "158861",
+      "score": 0.645,
+      "title": "AI Research Engineer"
+    },
+    {
+      "offer_id": "167679",
+      "score": 0.6422,
+      "title": "Research Engineer: Clinical Simulation & Agent Evals"
+    }
+  ],
+  "q16": [
+    {
+      "offer_id": "167581",
+      "score": 0.8843,
+      "title": "Senior Rust Developer"
+    },
+    {
+      "offer_id": "158494",
+      "score": 0.7551,
+      "title": "Containerization & Virtualisation Engineer"
+    },
+    {
+      "offer_id": "167675",
+      "score": 0.7441,
+      "title": "Senior Rust Engineer"
+    },
+    {
+      "offer_id": "167618",
+      "score": 0.7401,
+      "title": "Senior Software Engineer"
+    },
+    {
+      "offer_id": "167613",
+      "score": 0.7281,
+      "title": "Senior Backend Engineer"
+    },
+    {
+      "offer_id": "167582",
+      "score": 0.7066,
+      "title": "Senior Backend Software Engineer (Build Ecosystem team)"
+    },
+    {
+      "offer_id": "167627",
+      "score": 0.6906,
+      "title": "Staff Software Engineer"
+    },
+    {
+      "offer_id": "158550",
+      "score": 0.6831,
+      "title": "Senior Staff Backend Engineer"
+    },
+    {
+      "offer_id": "158635",
+      "score": 0.6829,
+      "title": "Staff Software Engineer, Security Factory: Static Analysis"
+    },
+    {
+      "offer_id": "158600",
+      "score": 0.6829,
+      "title": "Juju Software Engineer (Go)"
+    }
+  ],
+  "q17": [
+    {
+      "offer_id": "158996",
+      "score": 0.8114,
+      "title": "Cloud Operations Engineer"
+    },
+    {
+      "offer_id": "165571",
+      "score": 0.746,
+      "title": "Senior Engineer, Platform Security and Reliability"
+    },
+    {
+      "offer_id": "166449",
+      "score": 0.7397,
+      "title": "Staff Cloud Engineer"
+    },
+    {
+      "offer_id": "165461",
+      "score": 0.7341,
+      "title": "Senior Site Reliability Engineer"
+    },
+    {
+      "offer_id": "165568",
+      "score": 0.7257,
+      "title": "Platform Automation and Infrastructure Engineer"
+    },
+    {
+      "offer_id": "166424",
+      "score": 0.7253,
+      "title": "Senior MLOps Engineer - Advertising"
+    },
+    {
+      "offer_id": "166701",
+      "score": 0.7201,
+      "title": "Manager, ML Solutions Architecture - Token Factory"
+    },
+    {
+      "offer_id": "167627",
+      "score": 0.715,
+      "title": "Staff Software Engineer"
+    },
+    {
+      "offer_id": "154593",
+      "score": 0.7081,
+      "title": "Staff Infrastructure Engineer"
+    },
+    {
+      "offer_id": "152278",
+      "score": 0.7076,
+      "title": "AWS DevOps Engineer (Freelancer)"
+    }
+  ],
+  "q18": [
+    {
+      "offer_id": "152402",
+      "score": 0.6754,
+      "title": "Staff Quality Engineer"
+    },
+    {
+      "offer_id": "167730",
+      "score": 0.6658,
+      "title": "Senior Quality Assurance Engineer"
+    },
+    {
+      "offer_id": "166415",
+      "score": 0.6296,
+      "title": "Senior SDET - Real Estate"
+    },
+    {
+      "offer_id": "167612",
+      "score": 0.6238,
+      "title": "Senior QA Engineer (Manual)"
+    },
+    {
+      "offer_id": "165497",
+      "score": 0.6198,
+      "title": "1207 - QA Automation"
+    },
+    {
+      "offer_id": "158822",
+      "score": 0.6197,
+      "title": "Lead Engineer - AI Agent Voice Experience"
+    },
+    {
+      "offer_id": "167671",
+      "score": 0.6157,
+      "title": "Senior QA Engineer - LATAM"
+    },
+    {
+      "offer_id": "167714",
+      "score": 0.6123,
+      "title": "AI Product Engineer"
+    },
+    {
+      "offer_id": "164887",
+      "score": 0.6106,
+      "title": "Manual QA Engineer (Game Client)"
+    },
+    {
+      "offer_id": "158954",
+      "score": 0.6105,
+      "title": "Python Software Engineer - Ubuntu Hardware Certification Team"
+    }
+  ],
+  "q19": [
+    {
+      "offer_id": "165217",
+      "score": 0.7869,
+      "title": "Full Stack Product Software Engineer"
+    },
+    {
+      "offer_id": "166705",
+      "score": 0.7821,
+      "title": "Frontend Software Engineer"
+    },
+    {
+      "offer_id": "166909",
+      "score": 0.7789,
+      "title": "Senior Frontend Engineer"
+    },
+    {
+      "offer_id": "167637",
+      "score": 0.7674,
+      "title": "Freelance Senior iOS Developer"
+    },
+    {
+      "offer_id": "158175",
+      "score": 0.7605,
+      "title": "Staff Software Engineer, Frontend"
+    },
+    {
+      "offer_id": "166202",
+      "score": 0.7549,
+      "title": "Solutions Architect"
+    },
+    {
+      "offer_id": "165089",
+      "score": 0.7435,
+      "title": "AI Application Engineer, APJ"
+    },
+    {
+      "offer_id": "158995",
+      "score": 0.7388,
+      "title": "Staff Software Engineer, Tools & Systems"
+    },
+    {
+      "offer_id": "166921",
+      "score": 0.7387,
+      "title": "Sr. Software Engineer (Fullstack/Backend)"
+    },
+    {
+      "offer_id": "152046",
+      "score": 0.736,
+      "title": "Senior Game Developer"
+    }
+  ],
+  "q20": [
+    {
+      "offer_id": "166921",
+      "score": 0.7083,
+      "title": "Sr. Software Engineer (Fullstack/Backend)"
+    },
+    {
+      "offer_id": "166930",
+      "score": 0.7061,
+      "title": "Senior Staff Engineer, Open Source Server"
+    },
+    {
+      "offer_id": "154637",
+      "score": 0.7012,
+      "title": "Site Reliability Engineer 2"
+    },
+    {
+      "offer_id": "167617",
+      "score": 0.6992,
+      "title": "Senior Backend Software Engineer"
+    },
+    {
+      "offer_id": "149971",
+      "score": 0.6967,
+      "title": "Software Engineer - Data Infrastructure"
+    },
+    {
+      "offer_id": "158996",
+      "score": 0.6889,
+      "title": "Cloud Operations Engineer"
+    },
+    {
+      "offer_id": "158826",
+      "score": 0.6856,
+      "title": "Partner Solutions Architect , AI Builder"
+    },
+    {
+      "offer_id": "167746",
+      "score": 0.6797,
+      "title": "Senior Infrastructure Engineer/SRE"
+    },
+    {
+      "offer_id": "152173",
+      "score": 0.6779,
+      "title": "Professional Services Engineer"
+    },
+    {
+      "offer_id": "167184",
+      "score": 0.6746,
+      "title": "AI Software Engineer (m/f/d)"
+    }
+  ]
+}
